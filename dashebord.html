@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    :root {
+        --primeira_cor: #0F172A;
+        --texto-color: #F8FAFC;
+        --texto_secundario: #94A3B8;
+        --hover: #2563EB;
+        --navegacao: #020617;
+        --background-color: #F8FAFC;
+        --border-radius: 5px;
+        --paddingnav: .5rem;
+    }
+    body {
+        background-color: var(--primeira_cor);
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    }
+    .home_dashebod {
+        grid-column: 1 / -1;
+        display: flex;
+        justify-content: space-between;
+        background-color: var(--navegacao);
+        margin-bottom: 2rem;
+        color: var(--texto-color);
+    }
+    .nav-dash {
+        display: flex;
+        gap: 1rem;
+        padding: .5rem;
+        align-items: center;
+        
+    }
+    .nav-dash a {
+        text-decoration: none;
+        text-transform: capitalize;
+        color: var(--texto-color);
+        margin-right: .5rem;
+        padding: .5rem;
+        border-radius: var(--border-radius);
+    }
+    .nav-dash h1 {
+        text-transform: capitalize;
+        margin-right: .8rem;
+    }
+    .nav-dash a:hover {
+        background-color: var(--hover);
+    }
+    .conatiner-home {
+        display: flex;
+        gap: 1.5rem;
+        flex-direction: column;
+    }
+    .btn-produtos a{
+        text-decoration: none;
+        color: var(--texto-color);
+        padding: .5rem;
+        background-color: var(--navegacao);
+        border-radius: var(--border-radius);
+        text-transform: capitalize;
+    }
+    .input-selection {
+        padding: .5rem 1rem;
+        border: none;
+        outline: 1px solid rgba(0, 0, 0, 0.71);
+    }
+    .conteudo {
+        grid-column: 1;
+    }
+    
+</style>
+<body>
+    <header class="home_dashebod">
+        <img style="width: 10%;" src="imagens_para_projeto/logo.netosantos.png.png" alt="">
+        <nav class="nav-dash">
+            <h1 class="operador">opredor</h1>
+            <a href="#">conta</a>
+            <a href="#">voltar</a>
+            <a href="#">sair</a>
+        </nav>
+    </header>
+    <main class="hero-container">
+       <section class="conatiner-home">
+        <input class="input-selection" type="search" placeholder="Pesquisar produtos">
+        <div class="btn-produtos">
+            <a href="#">produtos</a>
+            <a href="#">bebidas</a>
+            <a href="#">lanches</a>
+            <a href="#">doces</a>
+        </div>
+        
+       </section>
+       <div class="conteudo">
+        <section>
+
+        </section>
+        <section class="container-compras">
+            <h2>carrinho de compras</h2>
+            <div>
+
+            </div>
+            <div>
+                <h3>subtotal</h3>
+                <h3>desconto</h3>
+                <h4>total</h4>
+                <form id="pagamento">
+                    <label for="">forma de pagamento</label>
+                    <select name="pagamento" id="pagamento">
+                        <option value="pagamento">débito</option>
+                        <option value="pagamento">credito</option>
+                        <option value="">pix</option>
+                    </select>
+                    <button type="submit">pagar</button>
+                </form>
+            </div>
+        </section>
+       </div>
+    </main>
+</body>
+</html>

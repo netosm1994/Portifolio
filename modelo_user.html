@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tela de usúario</title>
+</head>
+<style>
+    :root {
+        --primeira_cor: #0F172A;
+        --texto-color: #F8FAFC;
+        --texto_secundario: #94A3B8;
+        --hover: #2563EB;
+        --navegacao: #020617;
+        --background-color: #F8FAFC;
+        --border-radius: 5px;
+        --paddingnav: .5rem;
+
+    }
+    body {
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        background-color: var(--primeira_cor);
+    }
+    .img-dv img{
+        display: block;
+        width: 20%;
+
+    }
+    body {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        row-gap: 2rem;
+        
+       
+    }
+    .home_user {
+        grid-column: 1 / -1;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        background-color: var(--navegacao);
+    }
+    .img-dv {
+        grid-column: 1;
+
+    }
+    .navigation {
+        grid-column: 2;
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        
+    }
+    .nav-home ul {
+        display: flex;
+        justify-content: flex-end;
+        gap: 1rem;
+        list-style: none;
+    }
+    .nav-home ul a {
+        text-decoration: none;
+        text-transform: capitalize;
+        color: var(--texto-color);
+        padding: .5rem;
+        border-radius: var(--border-radius);
+        font-weight: bold;
+        text-wrap: nowrap;
+        
+    }
+    .nav-home a:hover {
+        background-color: var(--hover);
+    }
+    .config {
+        grid-column: 3;
+        display: flex;
+        justify-content: center;
+        gap: 1rem;
+        align-items: center;
+    }
+    .config a {
+        text-transform: capitalize;
+        text-decoration: none;
+        color: var(--texto-color);
+        border-radius: var(--border-radius);
+        padding: var(--paddingnav);
+    }
+    .config a:hover {
+        background-color: var(--hover);
+    }
+    .container-center {
+        grid-column: 2;
+        display: grid;
+        place-items: center;
+        min-height: 50vh;
+        background-color: white;
+        border-radius: var(--border-radius);
+        margin-top: 3rem;
+        box-shadow: 1px 1px 10px 5px black;
+        
+        
+    }
+    fieldset {
+        padding: 2rem;
+        display: flex;
+        flex-direction: column;
+        background-color: white;
+        border: none;
+    }
+    input {
+        padding: .5rem 1rem;
+        margin-bottom: .5rem;
+        margin-top: .5rem;
+        border: none;
+        outline: 1px solid black;
+        border-radius: var(--border-radius);
+    }
+    label {
+        text-transform: capitalize;
+        font-weight: bold;
+    }
+    legend {
+        text-transform: capitalize;
+        font-weight: bold;
+        border-radius: var(--border-radius);
+        background-color: var(--navegacao);
+        color: var(--texto-color);
+        padding: var(--paddingnav);
+    }
+    button {
+        text-transform: capitalize;
+        padding: var(--paddingnav);
+        color: var(--texto-color);
+        background-color: var(--navegacao);
+        border: none;
+        border-radius: var(--border-radius);
+        cursor: pointer;
+    }
+    button:hover {
+        background-color: var(--hover);
+    }
+    svg {
+        margin-right: .5rem;
+        color: black;
+    }
+    .svg-color {
+        color: white;
+    }
+  
+
+
+</style>
+  
+<body>
+    <header class="home_user">
+        <div class="img-dv">
+            <img class="logo" src="imagens_para_projeto/logo.netosantos.png.png" alt="logo da empresa">
+        </div>
+        <div class="navigation">
+            <nav class="nav-home">
+                <ul>
+                    <li>
+                        <a href="#">cadastrar usúario</a>
+                    </li>
+                    <li>
+                        <a href="#">redefinir senha</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>    
+        <div class="config">
+            <a href="#"><svg class="svg-color" viewBox="0 0 24 24" color="#6c584c" stroke-width="2" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" width="25" height="25" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <path d="M14.305 19.53l0.923-0.382" />
+    <path d="M15.228 16.852l-0.923-0.383" />
+    <path d="M16.852 15.228l-0.383-0.923" />
+    <path d="M16.852 20.772l-0.383 0.924" />
+    <path d="M19.148 15.228l0.383-0.923" />
+    <path d="M19.53 21.696l-0.382-0.924" />
+    <path d="M2 21a8 8 0 0 1 10.434-7.62" />
+    <path d="M20.772 16.852l0.924-0.383" />
+    <path d="M20.772 19.148l0.924 0.383" />
+    <circle cx="10" cy="8" r="5" />
+    <circle cx="18" cy="18" r="3" />
+</svg></a>
+            <a href="#"><svg class="svg-color" viewBox="0 0 24 24" color="#6c584c" stroke-width="2" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" width="25" height="25" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <path d="M10 16l4-4-4-4" />
+    <path d="M3 12h11" />
+    <path d="M3 8V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-3" />
+</svg></a>
+        </div>
+    </header>
+    <main class="container-center">
+        <section>
+            <div class="entrada">
+                <form id="formulario">
+                    <fieldset>
+                        <legend>acesso</legend>
+    
+                        <label for="user"><svg viewBox="0 0 24 24" color="#6c584c" stroke-width="2" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" width="25" height="25" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <circle cx="12" cy="8" r="5" />
+    <path d="M20 21a8 8 0 0 0-16 0" />
+</svg>usúario</label>
+                        <input type="text" id="user" placeholder="Digite seu usúario" required>
+    
+                        <label for="senha"><svg viewBox="0 0 32 32" color="#6c584c" fill="currentColor" width="25" height="25" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <path d="M6 7v18a1 1 0 0 1-2 0V7a1 1 0 0 1 2 0zM17.5 13.8125 15 14.625V12a1 1 0 0 0-2 0v2.625l-2.5-0.8125a1.0013 1.0013 0 0 0-0.625 1.9025l2.5 0.8113-1.5425 2.125a1 1 0 1 0 1.6175 1.175l1.5425-2.125 1.5425 2.125a1 1 0 1 0 1.6175-1.175l-1.5425-2.125 2.5-0.8113a1 1 0 0 0-0.61-1.9025zM30.75 14.455a1 1 0 0 0-1.25-0.6425L27 14.625V12a1 1 0 0 0-2 0v2.625l-2.5-0.8112a1.0003 1.0003 0 0 0-0.6187 1.9025l2.5 0.8112-1.5425 2.125a1 1 0 1 0 1.6175 1.175l1.5425-2.125 1.5425 2.125a1 1 0 1 0 1.6175-1.175l-1.5425-2.125 2.5-0.8112A1 1 0 0 0 30.75 14.455z" />
+</svg>senha</label>
+                        <input type="password" placeholder="Digite sua senha" id="senha" required>
+                        <button type="submit">entrar</button>
+                    </fieldset>
+                </form>                
+            </div>
+        </section>
+    </main>
+    <script>
+        const envFormulario = document.getElementById('formulario');
+        const entrada = document.getElementById('user');
+        const senha = document.getElementById('senha');
+
+        envFormulario.addEventListener('submit', validacao);
+        
+        function validacao (event) {
+            event.preventDefault();
+            
+            const usuario = entrada.value;
+            const senha1 = senha.value;
+
+            if (usuario === 'neto' && senha1 === '123') { 
+                location.href = 'dashebord.html'
+
+            }else {
+                alert('acesso negado');
+            }
+
+
+        }
+    </script>
+</body>
+</html>
