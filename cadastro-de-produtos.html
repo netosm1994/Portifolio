@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cadstro de produtos</title>
+</head>
+<style>
+    :root {
+        --primeira_cor: #0F172A;
+        --texto-color: #F8FAFC;
+        --texto_secundario: #94A3B8;
+        --hover: #2563EB;
+        --navegacao: #020617;
+        --background-color: #F8FAFC;
+        --border-radius: 5px;
+        --paddingnav: .5rem;
+
+    }
+    body {
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        grid-template-rows: auto repeat(2, 1fr);
+        font-family: Arial, Helvetica, sans-serif;
+    }
+    .home-cadastro {
+        grid-column: 1 / 4;
+        display: flex;
+        align-items: center;
+        background-color: var(--navegacao);
+        
+        
+    }
+    .navegacao-home a{
+        display: flex;
+        text-transform: capitalize;
+        text-decoration: none;
+        color: white;
+        padding: var(--paddingnav);
+        border-radius: var(--border-radius);
+    }
+    .navegacao-home a:hover {
+        background-color: var(--hover);
+         
+    }
+    svg {
+        color: var(--texto-color);
+    }
+    .btn-nav {
+        display: flex;
+        flex-direction: row-reverse;
+        gap: 2rem;
+    }
+    .container-central {
+        grid-column: 1 / 4;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+    }
+    .section-central {
+        grid-column: 2;
+    }
+
+    form {
+        display: flex;
+        flex-direction: column;
+        gap: .5rem;
+    }
+    h1 {
+        text-transform: capitalize;
+        border: 1px solid black;
+        padding: 1rem;
+        border-radius: 8px;
+
+    }
+    label {
+        text-transform: uppercase;
+        font-weight: bolder;
+        margin-top: .5rem;
+
+    }
+    input {
+        padding: .5rem 1.5rem;
+        border-radius: var(--border-radius);
+        border: none;
+        outline: 1px solid red;
+    }
+
+    button {
+    padding: var(--paddingnav);
+    border-radius: var(--border-radius);
+    border: none;
+    outline: 1px solid var(--primeira_cor);
+    margin-top: .5rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+        
+    
+    }
+    
+    button:hover {
+        background-color: var(--hover);
+        color: var(--texto-color);
+    }
+    .tabelas-de-produtos {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        margin-top: 2rem;
+        
+        
+    }
+    .tabela table {
+        border-collapse: separate;
+        box-shadow: 1px 1px 8px black;
+        width: 100%;
+        
+        
+    }
+    .tabela th {
+        background-color: black;
+        color: var(--texto-color);
+        padding: 1rem;
+        text-transform: capitalize;
+        font-weight: 900;
+    }
+    .tabela {
+        border: solid 2px black;
+        border-radius: 8px;
+    }
+    th {
+        border: solid 2px black
+        ;
+    }
+    ::placeholder {
+        text-transform: uppercase;
+    }
+    td {
+        border: solid black 2px;
+        padding: 1rem;
+    }
+
+
+</style>
+<body>
+    <header class="home-cadastro">
+        <div>
+            <img src="imagens_para_projeto/logo.netosantos.png.png" alt="logo do estabelecimento" style="width: 10%;">
+        </div>
+        <nav class="navegacao-home">
+            <div class="btn-nav">
+                <a href="#"><svg viewBox="0 0 24 24" color="#6c584c" stroke-width="2" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" width="25" height="25" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <path d="M10 16l4-4-4-4" />
+    <path d="M3 12h11" />
+    <path d="M3 8V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-3" />
+</svg></a>
+<a href="#"><svg viewBox="0 0 32 32" color="#6c584c" fill="currentColor" width="25" height="25" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <path d="M10.7075 18.2925a1.0006 1.0006 0 0 1-1.415 1.415l-6-6a1 1 0 0 1 0-1.415l6-6a1.0006 1.0006 0 0 1 1.415 1.415L5.4138 13zM16 12h-3.5862l4.2937-4.2925a1.0006 1.0006 0 0 0-1.415-1.415l-6 6a1 1 0 0 0 0 1.415l6 6a1.0006 1.0006 0 0 0 1.415-1.415L12.4138 14H16a11.0125 11.0125 0 0 1 11 11 1 1 0 0 0 2 0 13.0138 13.0138 0 0 0-13-13z" />
+</svg></a>
+            </div>
+        </nav>
+    </header>
+    <main class="container-central">
+        <section class="section-central">
+            <div class="formulario">
+                <h1>cadastro de produtos</h1>
+                <form id="form">
+                    <label for="cadstro">insira o produto aqui</label>
+                    <input type="text" placeholder="insira o nome do produto" id="cadastro">
+                    <label for="valor">valor</label>
+                    <input type="number" placeholder="inserir o valor do produto" id="valor">
+                    <label for="quantidade">quantidade</label>
+                    <input type="text" placeholder="quantidade do produto" id="quantidade">
+                    <button class="btn-produtos" type="submit">confirmar</button>
+                    <button class="btn-produtos" type="reset" id="delete">limpar campo</button>
+                </form>
+            </div>
+        </section>
+        <section class="tabelas-de-produtos">
+            <div class="tabela">
+                <table>
+                    <tr>
+                        <th>opção</th>
+                        <th>produto</th>
+                        <th>valor</th>
+                        <th>quantidade</th>
+                        <th>peso</th>
+                    </tr>
+                    <tbody id="tbody">
+
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+    <script>
+        const cadstro = document.getElementById('form');
+        const input  = document.getElementById('cadastro');
+        const tbody1 = document.getElementById('tbody');
+        const entrvalor = document.getElementById('valor');
+        
+        
+
+        cadstro.addEventListener('submit', produto)
+       
+        
+        function produto (event) {
+            event.preventDefault()
+            const entr = entrvalor.value;
+           
+           
+           
+            const valorProduto = input.value;
+            const tr = document.createElement('tr');            
+            const linha2 = document.createElement('td');
+            const linha = document.createElement('td');
+            const btn = document.createElement('button');
+            const btn2 = document.createElement('button');
+
+            btn.textContent = 'delete'
+            tr.appendChild(btn)
+            btn.style.marginLeft = '15px';
+            
+            btn2.textContent = 'editar'
+            tr.appendChild(btn2)
+            btn2.style.marginLeft = '15px';
+            
+            btn.addEventListener('click', deletar)
+
+            function deletar (event) {
+                event.preventDefault()
+
+               tr.remove()
+
+                
+
+
+
+            }
+
+            btn2.addEventListener('click', editar)
+
+            function editar (event) {
+                event.preventDefault()
+
+                entr.value = linha2.textContent;
+                valorProduto.value = linha.textContent;
+
+                btn2.textContent = 'confirmar'
+
+
+            }
+            
+            linha2.textContent = entr;
+            tr.appendChild(linha);
+            
+            linha.textContent = valorProduto; 
+            tr.appendChild(linha2);
+
+            
+            tbody1.appendChild(tr)
+
+        }
+        
+    </script>
+</body>
+</html>
