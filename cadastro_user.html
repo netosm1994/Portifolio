@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cadastrar Usuário</title>
+</head>
+<style>
+    :root {
+        --primeira_cor: #0F172A;
+        --texto-color: #F8FAFC;
+        --texto_secundario: #94A3B8;
+        --hover: #2563EB;
+        --navegacao: #020617;
+        --background-color: #F8FAFC;
+        --border-radius: 5px;
+        --paddingnav: .5rem;
+
+    }
+    body {
+        background-color: var(--primeira_cor);
+        font-family: Arial, Helvetica, sans-serif;
+    }
+    .logo {
+        width: 5%;
+        border-radius: 8px;
+    }
+    .home_user {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1rem 2rem;
+        background-color: var(--navegacao);
+        border-radius: 8px;
+        
+    }
+    .nav-home ul {
+        display: flex;
+        gap: 1.5rem;
+        list-style: none;
+    }
+    .nav-home a {
+        text-decoration: none;
+        text-transform: capitalize;
+        color: var(--texto-color);
+    }
+    svg {
+        color: var(--texto-color);
+        padding: .5rem;
+        border-radius: 8px;
+    }
+    svg:hover {
+        background-color: var(--hover);
+    }
+    .cliente_title {
+        text-align: center;
+        text-transform: uppercase;
+        color: var(--texto-color);
+        text-shadow: 1px 1px 12px black;
+    }
+    legend {
+        text-align: center;
+        text-transform: uppercase;
+        font-weight: bold;
+        padding: 1rem;
+        color: var(--texto-color);
+    }
+</style>
+<body>
+    <header>
+        <header class="home_user">
+        <div class="img-dv">
+            <img class="logo" src="imagens_para_projeto/logo.netosantos.png.png" alt="logo da empresa">
+        </div>
+        <div class="navigation">
+            <nav class="nav-home">
+                <ul>
+                    <li>
+                        <a href="#">cadastrar usúario</a>
+                    </li>
+                    <li>
+                        <a href="#">redefinir senha</a>
+                    </li>
+                </ul>
+            </nav>
+        </div> 
+        <div class="svg">
+             <a href="#"><svg class="svg-color" viewBox="0 0 24 24" color="#6c584c" stroke-width="2" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" width="25" height="25" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <path d="M10 16l4-4-4-4" />
+    <path d="M3 12h11" />
+    <path d="M3 8V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-3" />
+</svg></a>
+        </div>   
+    </header>
+    <main>
+        <section class="cadastro">
+            <h1 class="cliente_title">cadastro de cliente</h1>
+            <form>
+                <fieldset>
+                    <legend>cadastre seu cliente aqui</legend>
+
+                    <label for="cliente">cliente</label>
+                    <input type="text" id="cliente" placeholder="nome do cliente">
+                    <button class="conf_cliente">salvar</button>
+
+                </fieldset>
+            </form>
+            <nav>
+                <ol>
+                    <li></li>
+                </ol>
+            </nav>
+        </section>
+    </main>
+
+    
+</body>
+</html>
